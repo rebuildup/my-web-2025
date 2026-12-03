@@ -34,3 +34,17 @@ jsonwebtoken = "9"
 
 [dev-dependencies]
 tower = { version = "0.4", features = ["util"] }
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.debugging]
+inherits = "dev"
+debug = true
+
+[profile.debugging.package."*"]
+debug = true
+
